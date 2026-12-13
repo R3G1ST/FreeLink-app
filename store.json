@@ -3,5 +3,5 @@
   "tagline": "Кроссплатформенный VPN-клиент на sing-box: Windows, macOS и Linux",
   "description": "Кроссплатформенный VPN-клиент на sing-box с профилями маршрутизации, подписками и поддержкой Windows, macOS и Linux.",
   "category": "security",
-  "icon": "res/rc/base_icon.png"
+  "icon": "res/public/FreeLink.png"
 }
